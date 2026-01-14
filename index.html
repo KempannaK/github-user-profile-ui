@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GitHub User Explorer</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#0f172a",
+            secondary: "#64748b",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+  <div class="min-h-screen flex flex-col items-center px-4 py-10">
+
+    <!-- Header -->
+    <header class="w-full max-w-5xl mb-10">
+      <h1 class="text-3xl font-semibold text-primary">
+        GitHub User Explorer
+      </h1>
+      <p class="text-secondary mt-2">
+        Search and view public GitHub profile information
+      </p>
+    </header>
+
+    <!-- Search -->
+    <section class="w-full max-w-5xl bg-white rounded-xl shadow-sm p-6 mb-8">
+      <div class="flex flex-col sm:flex-row gap-4">
+        <input
+          type="text"
+          placeholder="Enter GitHub username"
+          class="usernameinput flex-1 border border-slate-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900"
+        />
+        <button
+          class="search-btn bg-slate-900 text-white px-6 py-3 rounded-lg text-sm font-medium hover:bg-slate-800 transition"
+        >
+          Search
+        </button>
+      </div>
+    </section>
+
+    <!-- Profile Card -->
+    <section class="w-full max-w-5xl bg-white rounded-xl shadow-sm p-6">
+      <div class=" card flex flex-col md:flex-row gap-6">
+
+
+
+        <!-- Action -->
+        <div class="flex items-start">
+          <a
+            href="#"
+            class="text-sm font-medium text-slate-900 hover:underline"
+          >
+            View on GitHub →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
